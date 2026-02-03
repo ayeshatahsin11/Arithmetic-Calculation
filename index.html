@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's do some math</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <div id="calculator">
+       
+            <input type="text" readonly id="display">         
+            <!-- read only attribute means it'll only let us to see the values -->
+  
+        <div id="keys">
+            <button onclick="handleOperation('+')" class="operators">+</button>
+            <button onclick="handleOperation('7')">7</button>
+            <button onclick="handleOperation('8')">8</button>
+            <button onclick="handleOperation('9')">9</button>
+            <button onclick="handleOperation('-')" class="operators">-</button>
+            <button onclick="handleOperation('4')">4</button>
+            <button onclick="handleOperation('5')">5</button>
+            <button onclick="handleOperation('6')">6</button>
+            <button onclick="handleOperation('*')" class="operators">*</button>
+            <button onclick="handleOperation('1')">1</button>
+            <button onclick="handleOperation('2')">2</button>
+            <button onclick="handleOperation('3')">3</button>
+            <button onclick="handleOperation('/')" class="operators">/</button>
+            <button onclick="handleOperation('0')">0</button>
+            <button onclick="handleOperation('.')">.</button>
+            <button onclick="handleEvaluate('=')" class="operators">=</button>
+            <button onclick="handleClear('C')" class="operators">C</button>
+          
+        </div>
+    </div>
+<script src="calculations.js"></script>
+</body>
+</html>
