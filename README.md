@@ -1,8 +1,7 @@
-Project Overview
-This project is a fully functional, browser-based calculator developed using a clean stack of HTML5, CSS3, and vanilla JavaScript. The primary goal was to create a tool that isn't just functional, but also intuitive and visually appealing. By leveraging modern CSS techniques like Grid and Flexbox, ensuring that the buttons and display scale perfectly on a widescreen monitor.
+Project Overview :
+This project is a fully functional, browser-based calculator developed using a clean stack of HTML5, CSS3, and vanilla JavaScript. 
 
-Technical Implementation
-The core logic is powered by JavaScript, focusing on efficient DOM manipulation and event handling. Instead of relying on external libraries, I built a custom engine to process arithmetic operations, manage decimal precision, and handle user input errors (like preventing multiple decimal points in a single number). The script listens for user interactions through event delegation, processes the string of inputs, and updates the display in real-time. For the styling, I utilized CSS transitions and pseudo-classes to provide tactile feedback, giving the digital buttons a physical feel when clicked or hovered over.
-
+Technical Implementation :
+The core logic is powered by JavaScript, focusing on efficient DOM manipulation and event handling. Instead of relying on external libraries, I built a custom engine to process arithmetic operations, manage decimal precision, and handle user input errors (like preventing multiple decimal points in a single number). 
 How to Use and Contribute
-To get this calculator running on your machine, simply clone the repository and open the index.html file in any modern web browser—no complex installation or dependencies required. It supports all standard operations including addition, subtraction, multiplication, and division, along with a "Clear" function to reset the state. This project is open-source under the MIT License, and I welcome any feedback or contributions, especially regarding advanced mathematical functions or UI themes, to help further refine the user experience.
+To get this calculator running on your machine, simply clone the repository and open the index.html file in any modern web browser—no complex installation or dependencies required. Open it in your browser, simply click on a number, then you can use your keyboard to do your preferred arithmetic operations!
