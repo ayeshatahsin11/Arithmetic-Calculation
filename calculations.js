@@ -6,8 +6,10 @@ const display = document.getElementById("display")
 function handleOperation(input) {
     // যদি ডিসপ্লেতে শুধু '0' থাকে, তবে সেটা সরিয়ে নতুন ইনপুট বসাবে
     if (display.value === "0") {
+        display.focus()
         display.value = input;
     } else {
+        display.focus()
         display.value += input;
     }
 }
@@ -37,16 +39,31 @@ function handleClear(){
 
 
 function handleDelete() {
-    // ডিসপ্লের বর্তমান ভ্যালু যদি '0' বা 'Error' হয়, তবে কিছু করার দরকার নেই
-    if (display.value === "0" || display.value === "Syntax Error") {
-        return;
+    // কার্সর বা সিলেকশন কোথায় আছে তা খুঁজে বের করা
+    const start = display.selectionStart;
+    const end = display.selectionEnd;
+
+    // যদি কিছু সিলেক্ট করা না থাকে (শুধু কার্সর এক জায়গায় থাকে)
+    if (start === end) {
+        // কার্সরের ঠিক আগের অক্ষরটি ডিলিট করবে
+        display.value = display.value.substring(0, start - 1) + display.value.substring(end);
+        
+        // ডিলিট করার পর কার্সরটিকে সঠিক জায়গায় সেট করা
+        display.setSelectionRange(start - 1, start - 1);
+    } else {
+        // যদি মাউস দিয়ে টেনে কিছু অংশ সিলেক্ট করা থাকে, তবে পুরো সিলেক্টেড অংশ ডিলিট হবে
+        display.value = display.value.substring(0, start) + display.value.substring(end);
+        
+        // কার্সরটিকে সিলেকশনের শুরুতে ফিরিয়ে আনা
+        display.setSelectionRange(start, start);
     }
 
-    // slice(0, -1) মানে হলো প্রথম থেকে শুরু করে একদম শেষের আগেরটি পর্যন্ত রাখা
-    display.value = display.value.slice(0, -1);
-
-    // যদি ডিলিট করতে করতে ডিসপ্লে একদম খালি হয়ে যায়, তবে আবার '0' বসিয়ে দিবে
+    // যদি সব ডিলিট হয়ে যায়, তবে ডিফল্ট '0' বসানো
     if (display.value === "") {
         display.value = "0";
     }
+    
+    // ডিসপ্লেতে ফোকাস ধরে রাখা যাতে ডিলিট করার পর কার্সর দেখা যায়
+    display.focus();
 }
+
