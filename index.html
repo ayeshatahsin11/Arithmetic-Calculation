@@ -10,7 +10,7 @@
  
     <div id="calculator">
        
-            <input type="text" readonly id="display">         
+           <textarea readonly id="display" type = "text">0</textarea>    
             <!-- read only attribute means it'll only let us to see the values -->
   
         <div id="keys">
@@ -31,9 +31,10 @@
             <button onclick="handleOperation('.')">.</button>
             <button onclick="handleEvaluate('=')" class="operators">=</button>
             <button onclick="handleClear('C')" class="operators">C</button>
-          
+            <button onclick="handleDelete('DEL')" class="operators">DEL</button>
         </div>
     </div>
 <script src="calculations.js"></script>
 </body>
 </html>
+

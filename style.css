@@ -15,14 +15,20 @@ body{
 }
 #display{
     width: 100%;
-   padding: 40px;
+    white-space: pre-wrap; /* নতুন লাইন দেখানোর জন্য */
+    height: auto;          /* যাতে দুই লাইন দেখা যায় */
+    text-align: right;
+   padding: 20px 30px;
    font-size: 50px;
    font-weight: bold;
    color: black;
    background: rgba(176, 176, 176,30%);
    border: none;
    border-bottom: 2px solid black;
+   box-sizing: border-box;
+   resize: none;
 }
+
 #keys{
     display: grid;
     grid-template-columns: repeat(4, 1fr);  
